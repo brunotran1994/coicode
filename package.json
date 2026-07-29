@@ -1,0 +1,14 @@
+{
+  "name": "cicd-playground",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test",
+    "build": "node -e \"console.log('build ok')\""
+  },
+  "devDependencies": {
+    "eslint": "^9.9.0"
+  }
+}
